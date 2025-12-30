@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\tasksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:tasksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\data\\tasks.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:data\\tasks.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|d:\\users\\genis\\source\\repos\\desktophost\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D173BD28-E2EF-4113-86D2-B992B379F12B}|DesktopHost.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\Message.cs",
+              "RelativeDocumentMoniker": "Message.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\Message.cs",
+              "RelativeToolTip": "Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:32:29.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TasksService.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\TasksService.cs",
+              "RelativeDocumentMoniker": "TasksService.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\TasksService.cs",
+              "RelativeToolTip": "TasksService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:20:28.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskItem.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\TaskItem.cs",
+              "RelativeToolTip": "TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:15:59.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tasks.json",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\data\\tasks.json",
+              "RelativeDocumentMoniker": "data\\tasks.json",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\data\\tasks.json",
+              "RelativeToolTip": "data\\tasks.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T19:05:40.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:16:36.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-30T18:06:40.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\Users\\Genis\\source\\repos\\DesktopHost\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-30T17:59:29.405Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
